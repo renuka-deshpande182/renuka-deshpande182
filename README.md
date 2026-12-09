@@ -1,16 +1,73 @@
-## Hi there 👋
+# 👋 Hi, I'm Renuka Deshpande
 
-<!--
-**renuka-deshpande182/renuka-deshpande182** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Graduate | Aspiring Software Developer | Full Stack Java Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an MCA graduate interested in software development, programming, and web application development. I enjoy learning new technologies and developing practical programming projects.
+
+## 👩‍💻 About Me
+
+- 🎓 MCA Graduate
+- 💻 Aspiring Software Developer
+- 🌱 Learning and improving Full Stack Java Development
+- 🔍 Looking for entry-level Software Developer opportunities
+- 🎯 Interested in developing real-world applications
+
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- C and C++
+- Java and Advanced Java
+- Python and Advanced Python
+
+**Web Development**
+- HTML
+- CSS
+- JavaScript
+- ASP.NET
+- VB.NET
+- Full Stack Web Development
+
+**Database Technologies**
+- SQL
+- Oracle
+
+**Other Technologies**
+- Android Programming
+- Data Science
+
+**Additional Qualification**
+- MS-CIT
+
+## 🚀 Areas of Interest
+
+- Full Stack Java Development
+- Java Application Development
+- Python Development
+- Web Application Development
+- Database Management
+
+## 📚 Projects
+
+My GitHub portfolio will include practical projects in:
+
+- Core Java and Advanced Java
+- Python Programming
+- SQL and Database Management
+- HTML, CSS and JavaScript
+- Full Stack Java Web Applications
+- Android Programming
+
+## 🎯 Career Objective
+
+To begin my career as a Software Developer, apply my technical knowledge, contribute to development projects, and continuously improve my programming and problem-solving skills.
+
+## 🤝 Connect With Me
+
+- LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/renuka-deshpande-326089374)
+- GitHub: [My GitHub Profile](https://github.com/renuka-deshpande182)
+
+---
+
+⭐ Thank you for visiting my profile!
