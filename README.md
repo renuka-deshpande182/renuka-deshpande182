@@ -48,6 +48,30 @@ I am an MCA graduate interested in software development, programming, and web ap
 - Web Application Development
 - Database Management
 
+## 🏆 Certifications & Achievements
+
+I have completed technical certifications in:
+
+- Java Programming – 87%
+- Advanced Java – 91%
+- Python Programming – 83%
+- Advanced Python – 85%
+- Full Stack Web Development – 89%
+- Android Programming – 91%
+- Web Application Development – 83%
+- Oracle SQL & PL/SQL – 83%
+- C Programming – 88%
+- C++ Programming – 84%
+- ASP.NET – 91%
+- VB.NET – 89%
+
+👉 [View All My Certificates](https://github.com/renuka-deshpande182/Renuka-Certifications)
+
+## 💼 Internship Experience
+
+- Full Stack Java Development Internship
+- Data Science Internship  
+
 ## 📚 Projects
 
 My GitHub portfolio will include practical projects in:
